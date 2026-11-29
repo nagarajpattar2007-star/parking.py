@@ -1,9 +1,8 @@
-v_type = input ("Enter vehicle type(two wheeler/four wheeler/heavy): ")
-hours = int(input("Enter number of hours parked: "))
+v_num = input("Enter vehicle number: ")
+v_type = input("Enter vehicle type (Two-wheeler/Four-wheeler/Heavy): ")
+hours = int(input("Enter parking hours: "))
 
-rates = {"two wheeler": 20, "four wheeler": 50, "heavy": 100}
+rates = {"Two-wheeler": 20, "Four-wheeler": 50, "Heavy": 100}
 fee = rates.get(v_type, 0) * hours
 
-print (f"vehicle type: {v_type}")
-print (f"Parking duration: {hours} hours")
-print (f"Total parking: Rs{fee} ")
+print(f"Number: {v_num} | Type: {v_type} | Hours: {hours} | Total Fee: Rs. {fee}")
